@@ -1,0 +1,22 @@
+{
+  "name": "ueh-on-thi-kthp",
+  "version": "1.0.0",
+  "description": "Web ôn thi kết thúc học phần cho sinh viên UEH, có AI tạo câu hỏi, tóm tắt và flashcards",
+  "main": "server/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "jszip": "^3.10.1",
+    "mammoth": "^1.8.0",
+    "multer": "^2.0.2",
+    "pdf-parse": "1.1.1"
+  }
+}
